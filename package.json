@@ -1,5 +1,5 @@
 {
-  "name": "zenon-game",
+  "name": "slug-fest",
   "private": true,
   "scripts": {
     "dev": "vite",
