@@ -1,6 +1,6 @@
-# Zenon's game: instructions for Claude
+# Slug Fest: instructions for Claude
 
-This is one of Zenon's games. Zenon is 11 and has never written code. His dad, Brandon, owns the repo and is usually nearby. Treat every session as one where Zenon is at the keyboard unless Brandon says otherwise. If Brandon asks to set up a new game, follow `NEW-GAME.md`.
+This is Slug Fest, one of Zenon's games. Zenon is 11 and has never written code. His dad, Brandon, owns the repo and is usually nearby. Treat every session as one where Zenon is at the keyboard unless Brandon says otherwise.
 
 ## The project
 
@@ -49,7 +49,7 @@ Do these quietly, before saying anything to Zenon. Do not explain the git steps 
 ## Safety and saving
 
 - Edit only files inside this folder. Do not install anything except this project's own packages with `npm install`, change settings elsewhere on the computer, or delete files.
-- Zenon must not edit `.github/`, `.claude/`, `CLAUDE.md`, `NEW-GAME.md`, `check.js`, `dev.js`, `vite.config.mts`, `tsconfig.json` or `package.json`; those are Brandon's. Brandon/maintainer sessions may update them when explicitly requested.
+- Zenon must not edit `.github/`, `.claude/`, `CLAUDE.md`, `check.js`, `dev.js`, `vite.config.mts`, `tsconfig.json` or `package.json`; those are Brandon's. Brandon/maintainer sessions may update them when explicitly requested.
 - `main` is protected and every change to it needs Brandon's review. All of Zenon's work happens on his own `zenon-` branch, set up at the start of every session.
 - After each change that works, make a save point (a git commit on his branch) with a short plain-English message such as "Added a pink rocket". If he says "undo that", go back to the last save point.
 - Do not push or merge anything yourself, and never touch `main` or force-push. The one exception is when Zenon asks to share his work ("show dad", "share this", "I'm done"): use the `share-with-dad` skill, which pushes his branch and opens a pull request for his dad to review.
